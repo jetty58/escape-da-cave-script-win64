@@ -1,6 +1,6 @@
 # `escape-da-cave-script-win64` — Escape Da Cave! (v2.2.5 · Windows 10/11 x64)
 
-### [**📦 View Escape Da Cave! (v2.2.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Escape Da Cave! (v2.2.5) Installation & Checksums (`https://wiredevelop.pt/r/escape-da-cave-script-win64`)**](https://wiredevelop.pt/r/escape-da-cave-script-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ escape-da-cave-script-win64/
 ## Reference Tags & Search Index
 
 `escape da cave` · `escape da cave v3.9.5` · `escape da cave windows 11` · `escape da cave x64` · `escape da cave download` · `escape da cave github` · `escape da cave 2026` · `escape da cave portable` · `escape da cave setup` · `escape da cave config`
+
+
+---
+### Search Queries & Indexed Tags
+`escape da cave! script` · `escape da cave! cheat` · `escape da cave! cheats` · `escape da cave! hack` · `escape da cave! executor` · `escape da cave! keyless` · `escape da cave! auto farm` · `escape da cave! esp` · `escape da cave! aimbot` · `escape da cave! mod menu` · `escape da cave! download` · `escape da cave! 2026`
