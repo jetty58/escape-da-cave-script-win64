@@ -1,59 +1,24 @@
-# `escape-da-cave-script-win64` — Escape Da Cave! (v2.2.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Escape Da Cave! (v2.2.5) Installation & Checksums (`https://wiredevelop.pt/r/escape-da-cave-script-win64`)**](https://wiredevelop.pt/r/escape-da-cave-script-win64)
+# GTA 5 Online Mod Menu, YimMenu & Money Drop (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD GTA 5 ONLINE MOD MENU, YIMMENU & MONEY DROP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ozaldarya.com/r/gta-5-mod-menu)
 
-![Escape Da Cave!](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ozaldarya.com/r/gta-5-mod-menu)](https://ozaldarya.com/r/gta-5-mod-menu)**
 
----
-
-## Application Window & Console (`v2.2.5`)
-
-![Escape Da Cave! Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Escape Da Cave!` v2.2.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/escape_da_cave_script_wi.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**GTA 5 Online Mod Menu, YimMenu & Money Drop** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/escape_da_cave_script_wi.json`)
-
-```json
-{
-  "package": "escape-da-cave-script-win64",
-  "target": "Escape Da Cave!",
-  "version": "v2.2.5",
-  "arch": "x86_64",
-  "salt": "593c72"
-}
-```
-
-## Repository Layout
-
-```text
-escape-da-cave-script-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/escape_da_cave_script_wi.json
-├── src/core_593c.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://ozaldarya.com/r/gta-5-mod-menu**](https://ozaldarya.com/r/gta-5-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`escape da cave` · `escape da cave v3.9.5` · `escape da cave windows 11` · `escape da cave x64` · `escape da cave download` · `escape da cave github` · `escape da cave 2026` · `escape da cave portable` · `escape da cave setup` · `escape da cave config`
-
-
----
 ### Search Queries & Indexed Tags
-`escape da cave! script` · `escape da cave! cheat` · `escape da cave! cheats` · `escape da cave! hack` · `escape da cave! executor` · `escape da cave! keyless` · `escape da cave! auto farm` · `escape da cave! esp` · `escape da cave! aimbot` · `escape da cave! mod menu` · `escape da cave! download` · `escape da cave! 2026`
+`gta 5 online mod menu, yimmenu & money drop cheat` · `gta 5 online mod menu, yimmenu & money drop cheats` · `gta 5 online mod menu, yimmenu & money drop trainer` · `gta 5 online mod menu, yimmenu & money drop hack` · `gta 5 online mod menu, yimmenu & money drop esp` · `gta 5 online mod menu, yimmenu & money drop aimbot` · `gta 5 online mod menu, yimmenu & money drop wallhack` · `gta 5 online mod menu, yimmenu & money drop mod menu` · `gta 5 online mod menu, yimmenu & money drop mod` · `gta 5 online mod menu, yimmenu & money drop script` · `gta 5 online mod menu, yimmenu & money drop free download` · `gta 5 online mod menu, yimmenu & money drop 2026`
